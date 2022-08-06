@@ -22,21 +22,21 @@ mobiles his company creates. A simple assumption of the prices will not be profi
 Predict a price range, indicating how high the price is, using the Naive Bayes algorithm.
 
 = ((**Dataset Information:***))
-•battery power: Total energy a battery can store in one time measured in mAh
-•clock speed: The speed at which microprocessor executes instructions
-•fc: Front Camera megapixels
-•int_memory: Internal Memory in Gigabytes
-•m_dep: Mobile Depth in cm
-•mobile_wt: Weight of the mobile phone
-•n_cores: Number of cores of a processor
-•pc: Primary Camera megapixels
-•px_height: Pixel Resolution Height
-•px_width: Pixel Resolution width
-•ram: Random Access Memory in MegaBytes
-•sc_h: Screen Height of mobile in cm
-•sc_w: Screen Width of mobile in cm
-•talk_time: The longest time that a single battery charge will last when you are
-•price_range: This is the target variable with the value of 0(low cost), 1(medium cost), 2(high cost) and 3(very high cost).
+* •battery power: Total energy a battery can store in one time measured in mAh
+* •clock speed: The speed at which microprocessor executes instructions
+* •fc: Front Camera megapixels
+* •int_memory: Internal Memory in Gigabytes
+* •m_dep: Mobile Depth in cm
+* •mobile_wt: Weight of the mobile phone
+* •n_cores: Number of cores of a processor
+* •pc: Primary Camera megapixels
+* •px_height: Pixel Resolution Height
+* •px_width: Pixel Resolution width
+* •ram: Random Access Memory in MegaBytes
+* •sc_h: Screen Height of mobile in cm
+* •sc_w: Screen Width of mobile in cm
+* •talk_time: The longest time that a single battery charge will last when you are
+* •price_range: This is the target variable with the value of 0(low cost), 1(medium cost), 2(high cost) and 3(very high cost).
 
 = ((***Scope:***))
 ● Prepare and analyses data.
