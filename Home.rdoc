@@ -1,0 +1,50 @@
+                                                       In the name of Almighty Allah
+= ((*business understanding*))
+Data science is one of the contemporary sciences that is used in all aspects of life and to advance life's affairs. Part of what we learned is that data science is a science that discusses and finds a solution for the analysis of statistical influence surveys and those problems that exist in the real world.
+The most important element in this science is data, which is the basic element of models that are used to predict and analyze data, so knowing the data in the model is a major and fundamental part. Our model is necessary, by referring to several mobile phone production and sales companies, we collected the figures and specifications that are necessary for presenting and preparing the model. 
+                          
+
+((*Data understanding*))
+As we said before, data is a major and fundamental part of this science, and every data scientist should have information about data. The collected data was obtained through the research and survey that we had and we collected all the specifications that were necessary for the project.
+The ((*dataset*)) of the following project was taken from the website ((*(www.kaggle.com)*)) and the data of the model that we made was about (Mobile price prediction) and for this purpose the ((*naïve bayes*)) algorithm was used
+((*(Missing value)*)), which is a basic and important component during data collection, if we have the lowest ((*(Missing value)*)) in our model, the performance of our model will increase and it will have better accuracy. In the data model below, efforts have been made to avoid missing values, and in the data model below, we do not have any type of missing value.
+                  
+((*Data analysis*))
+In data science, we got to know several algorithms and learned that each of them has its effectiveness and some shortcomings, so in the data model we built, we used the Naïve bays algorithm, which divided our model into three categories: 1, which means low price, and 2, which means Average price and 3 means high price predicts.
+ 
+
+((*Mobile range prediction using (Naïve bays Algorithm)*))
+((*Mobile Price Range Prediction.*))
+Abstract
+There is a new mobile company and the CEO wants to give a tough fight to big companies like Apple, Samsung etc. He has no idea of how to estimate the price of
+mobiles his company creates. A simple assumption of the prices will not be profitable in this competitive world. To solve this problem, he collects sales data of mobile phones of various companies. Thus, the CEO has hired you to find out some relation between features of a mobile phone (eg:- RAM, Internal Memory etc) and its selling price
+**Problem Statement:**
+Predict a price range, indicating how high the price is, using the Naive Bayes algorithm.
+
+((**Dataset Information:***))
+•	battery power: Total energy a battery can store in one time measured in mAh
+•	clock speed: The speed at which microprocessor executes instructions
+•	fc: Front Camera megapixels
+•	int_memory: Internal Memory in Gigabytes
+•	m_dep: Mobile Depth in cm
+•	mobile_wt: Weight of the mobile phone
+•	n_cores: Number of cores of a processor
+•	pc: Primary Camera megapixels
+•	px_height: Pixel Resolution Height
+•	px_width: Pixel Resolution width
+•	ram: Random Access Memory in MegaBytes
+•	sc_h: Screen Height of mobile in cm
+•	sc_w: Screen Width of mobile in cm
+•	talk_time: The longest time that a single battery charge will last when you are
+•	price_range: This is the target variable with the value of 0(low cost), 1(medium cost), 2(high cost) and 3(very high cost).
+
+((***Scope:***))
+● Prepare and analyses data.
+● Train Naive Bayes model with data and check it’s performance.
+
+((***Learning Outcome:***))
+The company will get a better understanding of how the variables are linked to each
+other and how the EDA approach will help them gain more insights and knowledge
+about the data that we have and classify the data into similar groups using Naive Bayes.
+[data science project file.pdf](https://github.com/AbdulBariAmiri/Data-science-project/files/9274778/data.science.project.file.pdf)
+
